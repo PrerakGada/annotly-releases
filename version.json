@@ -1,16 +1,16 @@
 {
-  "version": "0.1.1",
-  "build": "2",
+  "version": "0.1.2",
+  "build": "3",
   "channel": "alpha",
   "bundleIdentifier": "com.engaze.annotly",
   "minimumSystemVersion": "26.0",
-  "releaseTag": "v0.1.1",
-  "releaseTitle": "Annotly 0.1.1 (alpha)",
+  "releaseTag": "v0.1.2",
+  "releaseTitle": "Annotly 0.1.2 (alpha)",
   "releasesRepository": "PrerakGada/annotly-releases",
-  "homebrewVersion": "0.1.1",
+  "homebrewVersion": "0.1.2",
   "cask": "annotly",
   "assets": {
-    "dmg": "Annotly-0.1.1.dmg",
-    "zip": "Annotly-0.1.1.zip"
+    "dmg": "Annotly-0.1.2.dmg",
+    "zip": "Annotly-0.1.2.zip"
   }
 }

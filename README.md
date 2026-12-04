@@ -9,10 +9,11 @@ This repository only holds the signed downloads. Website: <https://annotly.prera
 
 ## This is an alpha
 
-Annotly 0.1.1 remains an alpha. It is signed and notarized by Apple and passes its own automated checks, but those
+Annotly 0.1.2 remains an alpha. It is signed and notarized by Apple and passes its own automated checks, but those
 run against stand-ins for the screen: drawing over the real screen, clicking through, the global shortcuts and the
 cursor effects have not yet had real use. Expect rough edges, and keep another way to present at hand until Annotly
-has earned its place. There is no in-app updater: update with `brew upgrade --cask annotly` or the newest disk image.
+has earned its place. Annotly 0.1.2 includes automatic self-updates (Sparkle); existing 0.1.0/0.1.1 users upgrade
+manually once with `brew upgrade --cask annotly` or the newest disk image.
 
 The known gaps are listed in each [release](https://github.com/PrerakGada/annotly-releases/releases).
 
@@ -32,7 +33,7 @@ open -a Annotly
 
 Homebrew also links the `annotly` command-line tool.
 
-Or [download the DMG](https://github.com/PrerakGada/annotly-releases/releases/download/v0.1.1/Annotly-0.1.1.dmg):
+Or [download the DMG](https://github.com/PrerakGada/annotly-releases/releases/download/v0.1.2/Annotly-0.1.2.dmg):
 
 1. Open the downloaded disk image.
 2. Drag **Annotly** onto the **Applications** shortcut.
@@ -56,10 +57,12 @@ Annotly asks for nothing when it starts, and never needs Accessibility.
 ## Privacy
 
 Your marks and snaps stay on your Mac, in `~/Library/Application Support/Annotly` (and in a folder you choose, if you
-turn that on). Nothing is uploaded. Annotly has no account, no analytics and no telemetry, and does not check for
-updates. Its only network request is the feedback you send from Report a Problem… or Send Feedback…, and only when you
-press Send: your message, the name and email if you added them, and the Annotly version, macOS version and Mac model.
-The server notes a rough location (country, region and city) from your connection and stores no IP address.
+turn that on). Nothing is uploaded. Annotly has no account, no analytics and no telemetry. It makes only two kinds of
+network request: checking this repository's appcast for signed updates (hourly and shortly after launch, sending no
+system profile; can be turned off in Settings › General), and the feedback you send from Report a Problem… or Send
+Feedback…, only when you press Send: your message, the name and email if you added them, and the Annotly version,
+macOS version and Mac model. The server notes a rough location (country, region and city) from your connection and
+stores no IP address.
 
 ## Uninstall
 
