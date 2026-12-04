@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Annotly</title>
+    <link>https://annotly.prerakgada.in/</link>
+    <description>Annotly updates</description>
+    <language>en</language>
+    <item>
+      <title>Annotly 0.1.2 (alpha)</title>
+      <pubDate>Fri, 04 Dec 2026 10:18:46 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/annotly-releases/releases/tag/v0.1.2</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<p>Annotly 0.1.2 adds built-in self-updates via Sparkle 2.10 so future releases arrive automatically without downloading a new disk image by hand.</p>
+<ul><li>Automatic update checks run every hour and quietly shortly after launch, downloading EdDSA-signed, notarized updates in the background without sending any system profile. Automatic checks can be turned off in Settings › General.</li><li>High-visibility update indicators surface available and ready-to-install updates across the menu bar (status badge, menu item, and tooltip), the Annotly app menu, Settings (sidebar card, dot indicator, General, and About), and a top banner in the Library window, while keeping the live drawing overlay and control bar quiet during presentations.</li><li>Installing a downloaded update restarts cleanly with one click (<code>Restart to Update</code>).</li></ul>
+<p>Existing 0.1.0 and 0.1.1 users need to install this release manually once—download the DMG and drag Annotly to Applications, or run <code>brew upgrade --cask annotly</code>. From 0.1.2 onward, Annotly updates itself automatically.</p>
+<p>Requires Apple Silicon and macOS 26 or newer. This remains an alpha. Live drawing and screen-sharing acceptance are owner checks; this update is verified through automated tests, headless validation, and isolated off-screen renders. See the 0.1.0 release notes for the existing functional limitations.</p>]]></description>
+      <enclosure url="https://github.com/PrerakGada/annotly-releases/releases/download/v0.1.2/Annotly-0.1.2.zip" length="10084186" type="application/octet-stream" sparkle:edSignature="0ccuAEyofCeiOlSYkovGQagm4omkxLIKtH/NmsBVH9nQjeS5tmREJ5+f3npXn1VeUHcPentLHRwn92S0pU73BQ=="/>
+    </item>
+  </channel>
+</rss>
